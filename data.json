@@ -1,0 +1,1792 @@
+{
+ "updated": "2026-12-23",
+ "time": "13h",
+ "launched": "2026-12-23",
+ "pick": {
+  "id": "u1903",
+  "why": "O disco de estreia, de 1989. Na Locomotiva, o mesmo título sai por R$ 280."
+ },
+ "news": [
+  "Estreia do radar, com discos novos de rock em três lojas.",
+  "A Universal está com importados de rock a R$ 189,90.",
+  "Budang, de Florianópolis, tem dois LPs à venda na Locomotiva."
+ ],
+ "compare": [
+  {
+   "artist": "Blondie",
+   "title": "Blondie",
+   "rows": [
+    [
+     "Universal",
+     189.9,
+     "u1695"
+    ],
+    [
+     "Mooca",
+     340,
+     "https://moocadiscos.com.br/produtos/blondie-blondie-15hrg/"
+    ]
+   ]
+  },
+  {
+   "artist": "INXS",
+   "title": "Full Moon, Dirty Hearts",
+   "rows": [
+    [
+     "Universal",
+     189.9,
+     "u2970"
+    ],
+    [
+     "Mooca",
+     315,
+     "https://moocadiscos.com.br/produtos/inxs-full-moon-dirty-hearts-vo6mm/"
+    ]
+   ]
+  },
+  {
+   "artist": "Nine Inch Nails",
+   "title": "Pretty Hate Machine",
+   "rows": [
+    [
+     "Universal",
+     189.9,
+     "u1903"
+    ],
+    [
+     "Locomotiva",
+     280,
+     "https://www.locomotivadiscos.com.br/pd-9859cf-lp-nine-inch-nails-pretty-haye-machine-imp-novo-lacrado.html"
+    ]
+   ]
+  },
+  {
+   "artist": "The Libertines",
+   "title": "Anthems for Doomed Youth",
+   "rows": [
+    [
+     "Universal",
+     189.9,
+     "u8608"
+    ],
+    [
+     "Mooca",
+     255,
+     "m1sftz"
+    ]
+   ]
+  }
+ ],
+ "offers": [
+  {
+   "id": "u1903",
+   "artist": "Nine Inch Nails",
+   "title": "Pretty Hate Machine",
+   "genre": "Alternativo e indie",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 249.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-nine-inch-nails-pretty-hate-machine-importado-1903/p",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u6459",
+   "artist": "Nine Inch Nails",
+   "title": "Add Violence",
+   "genre": "Alternativo e indie",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 249.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-nine-inch-nails-add-violence-lp-importado-6459/p",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u9737",
+   "artist": "Rise Against",
+   "title": "Ricochet",
+   "genre": "Punk e hardcore",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 249.9,
+   "ed": "Importado, vinil preto",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-rise-against-ricochet-standard-black-vinyl-importado-9737/p",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u1682",
+   "artist": "Ghost",
+   "title": "Popestar",
+   "genre": "Metal",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 239.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-ghost-popestar-importado-1682/p",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u7486",
+   "artist": "Babymetal",
+   "title": "Metal Forth",
+   "genre": "Metal",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 229.9,
+   "ed": "Importado, vinil preto",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-babymetal-metal-forth-standard-black-disc-importado-7486/p",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u8990",
+   "artist": "Godsmack",
+   "title": "The Oracle",
+   "genre": "Metal",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 249.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-godsmack-the-oracle-importado-8990/p",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u5517",
+   "artist": "Poison",
+   "title": "Flesh & Blood",
+   "genre": "Metal",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 249.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-poison-flesh-blood-lp-intl-version-importado-5517/p",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u6607",
+   "artist": "Kiss",
+   "title": "Peter Criss",
+   "genre": "Metal",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 249.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-kiss-peter-criss-lp-back-to-black-importado-6607/p",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u1708",
+   "artist": "Def Leppard",
+   "title": "High 'n' Dry",
+   "genre": "Metal",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 269.9,
+   "ed": "Importado, remaster 2018",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-def-leppard-high-n-dry-remastered-2018-black-vinyl-importado-1708/p",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u3296",
+   "artist": "Def Leppard",
+   "title": "Adrenalize",
+   "genre": "Metal",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 249.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-def-leppard-adrenalize-lp1the-vinyl-collection-vol-2-importado-3296/p",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u8608",
+   "artist": "The Libertines",
+   "title": "Anthems for Doomed Youth",
+   "genre": "Alternativo e indie",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 239.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-the-libertines-anthems-for-doomed-youth-importado-8608/p",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u7240",
+   "artist": "The Libertines",
+   "title": "All Quiet on the Eastern Esplanade",
+   "genre": "Alternativo e indie",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 249.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-the-libertines-all-quiet-on-the-eastern-esplanade-importado-7240/p",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u7418",
+   "artist": "The Verve",
+   "title": "A Storm in Heaven",
+   "genre": "Alternativo e indie",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 249.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-the-verve-a-storm-in-heaven-importado-7418/p",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u8746",
+   "artist": "Violent Femmes",
+   "title": "Hallowed Ground",
+   "genre": "Alternativo e indie",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 249.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-violent-femmes-hallowed-ground-importado-8746/p",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u7492",
+   "artist": "Beck",
+   "title": "Mellow Gold",
+   "genre": "Alternativo e indie",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 249.9,
+   "ed": "Importado, 180 g",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-beck-mellow-gold-lp-black-180g-importado-7492/p",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u8637",
+   "artist": "Travis",
+   "title": "Good Feeling",
+   "genre": "Alternativo e indie",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 249.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-travis-good-feeling-importado-8637/p",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u8604",
+   "artist": "The Blinders",
+   "title": "Beholder",
+   "genre": "Alternativo e indie",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 229.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-the-blinders-beholder-importado-8604/p",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u8946",
+   "artist": "Inhaler",
+   "title": "It Won't Always Be Like This",
+   "genre": "Alternativo e indie",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 249.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-inhaler-it-wont-always-be-like-this-importado-8946/p",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u4986",
+   "artist": "Kings of Leon",
+   "title": "Can We Please Have Fun",
+   "genre": "Alternativo e indie",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 239.9,
+   "ed": "Importado, vinil preto",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-kings-of-leon-can-we-please-have-fun-standard-black-importado-4986/p",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u4387",
+   "artist": "Yungblud",
+   "title": "Weird!",
+   "genre": "Alternativo e indie",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 259.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-yungblud-weird-standard-vinyl-importado-4387/p",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u2607",
+   "artist": "Fall Out Boy",
+   "title": "Mania",
+   "genre": "Alternativo e indie",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 269.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-fall-out-boy-mania-importado-2607/p",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u2068",
+   "artist": "Tom Waits",
+   "title": "Swordfishtrombones",
+   "genre": "Alternativo e indie",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 249.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-tom-waits-swordfishtrombones-importado-2068/p",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u7255",
+   "artist": "Aerosmith & Yungblud",
+   "title": "One More Time",
+   "genre": "Rock clássico",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 249.9,
+   "ed": "Importado, vinil vermelho",
+   "color": "vermelho",
+   "url": "https://www.umusicstore.com/vinil-aerosmith-yungblud-one-more-time-red-aerosmith-store-exclusive-importado-7255/p",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u4625",
+   "artist": "Aerosmith",
+   "title": "Night in the Ruts",
+   "genre": "Rock clássico",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 259.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-aerosmith-night-in-the-ruts-lp-2023-importado-4625/p",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u7167",
+   "artist": "Aerosmith",
+   "title": "Done with Mirrors",
+   "genre": "Rock clássico",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 249.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-aerosmith-done-with-mirrors-importado-7167/p",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u6749",
+   "artist": "The Rolling Stones",
+   "title": "December's Children",
+   "genre": "Rock clássico",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 299.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-the-rolling-stones-decembers-children-and-everybodys-importado-6749/p",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u2679",
+   "artist": "The Rolling Stones",
+   "title": "Dirty Work",
+   "genre": "Rock clássico",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 299.9,
+   "ed": "Importado, half-speed",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-the-rolling-stones-dirty-work-2009-remastered-half-speed-new-cover-art-importado-2679/p",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u6758",
+   "artist": "The Rolling Stones",
+   "title": "Metamorphosis",
+   "genre": "Rock clássico",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 269.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-the-rolling-stones-metamorphosis-importado-6758/p",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u5654",
+   "artist": "The Rolling Stones",
+   "title": "Got Live If You Want It!",
+   "genre": "Rock clássico",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 299.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-the-rolling-stones-got-live-if-you-want-it-lp-importado-5654/p",
+   "stock": 1,
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u6750",
+   "artist": "The Rolling Stones",
+   "title": "England's Newest Hit Makers",
+   "genre": "Rock clássico",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 279.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-the-rolling-stones-englands-newest-hit-makers-importado-6750/p",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u1867",
+   "artist": "Tom Petty and the Heartbreakers",
+   "title": "Damn the Torpedoes",
+   "genre": "Rock clássico",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 249.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-tom-petty-and-the-heartbreakers-damn-the-torpedoes-importado-1867/p",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u8062",
+   "artist": "Thin Lizzy",
+   "title": "The Acoustic Sessions",
+   "genre": "Rock clássico",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 249.9,
+   "ed": "Importado, vinil preto",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-thin-lizzy-the-acoustic-sessions-2025-black-vinyl-importado-8062/p",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u1974",
+   "artist": "Small Faces",
+   "title": "From the Beginning",
+   "genre": "Rock clássico",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 263.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-small-faces-from-the-beginning-importado-1974/p",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u8119",
+   "artist": "The Band",
+   "title": "Northern Lights, Southern Cross",
+   "genre": "Rock clássico",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 249.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-the-band-northern-lightssouthern-cross-lp-importado-8119/p",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u7238",
+   "artist": "The Beach Boys",
+   "title": "Surf's Up",
+   "genre": "Rock clássico",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 249.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-the-beach-boys-surfs-up-importado-7238/p",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u1898",
+   "artist": "Mike Oldfield",
+   "title": "Tubular Bells",
+   "genre": "Rock clássico",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 249.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-mike-oldfield-tubular-bells-importado-1898/p",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u5891",
+   "artist": "Creedence Clearwater Revival",
+   "title": "Mardi Gras",
+   "genre": "Rock clássico",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 229.9,
+   "ed": "Importado, remaster 2025, vinil colorido",
+   "color": "dourado",
+   "url": "https://www.umusicstore.com/vinil-creedence-clearwater-revival-mardi-gras-lp-remastered-2025colored-vinyl-importado-5891/p",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u9973",
+   "artist": "Styx",
+   "title": "Paradise Theatre",
+   "genre": "Rock clássico",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 239.9,
+   "ed": "Importado, vinil azul",
+   "color": "azul",
+   "url": "https://www.umusicstore.com/vinil-styx-paradise-theatre-aqua-blue-vinyl-importado-9973/p",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u6854",
+   "artist": "Gary Moore",
+   "title": "Run for Cover",
+   "genre": "Rock clássico",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 239.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-gary-moore-run-for-cover-importado-6854/p",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u1695",
+   "artist": "Blondie",
+   "title": "Blondie",
+   "genre": "New wave e pop rock",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 249.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-blondie-blondie-importado-1695/p",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u7163",
+   "artist": "Blondie",
+   "title": "Eat to the Beat",
+   "genre": "New wave e pop rock",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 249.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-blondie-eat-to-the-beat-importado-7163/p",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u2970",
+   "artist": "INXS",
+   "title": "Full Moon, Dirty Hearts",
+   "genre": "New wave e pop rock",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 229.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-inxs-full-moon-dirty-hearts-importado-2970/p",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u3174",
+   "artist": "INXS",
+   "title": "The Swing",
+   "genre": "New wave e pop rock",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 229.9,
+   "ed": "Importado, remaster 2011",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-inxs-the-swing-2011-remaster-importado-3174/p",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u7148",
+   "artist": "Billy Idol",
+   "title": "Whiplash Smile",
+   "genre": "New wave e pop rock",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 249.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-billy-idol-whiplash-smile-importado-7148/p",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u8565",
+   "artist": "Pat Benatar",
+   "title": "Crimes of Passion",
+   "genre": "New wave e pop rock",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 249.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-pat-benatar-crimes-of-passion-importado-8565/p",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u8605",
+   "artist": "The Go-Go's",
+   "title": "Beauty and the Beat",
+   "genre": "New wave e pop rock",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 239.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-the-gogos-beauty-and-the-beat-importado-8605/p",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u9924",
+   "artist": "Crowded House",
+   "title": "Temple of Low Men",
+   "genre": "New wave e pop rock",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 249.9,
+   "ed": "Importado, vinil vermelho",
+   "color": "vermelho",
+   "url": "https://www.umusicstore.com/vinil-crowded-house-temple-of-low-men-limited-edition-red-vinyl-importado-9924/p",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "m141ip",
+   "artist": "Exciter",
+   "title": "Heavy Metal Maniac",
+   "genre": "Metal",
+   "store": "Mooca Discos",
+   "price": 265.0,
+   "pix": 251.75,
+   "ed": "Importado",
+   "color": "preto",
+   "stock": 1,
+   "url": "https://moocadiscos.com.br/produtos/exciter-heavy-metal-maniac-141ip/",
+   "old": 290.0,
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     265.0
+    ]
+   ]
+  },
+  {
+   "id": "mndei2",
+   "artist": "Dream Theater",
+   "title": "Falling into Infinity",
+   "genre": "Metal",
+   "store": "Mooca Discos",
+   "price": 420.0,
+   "pix": 399.0,
+   "ed": "Importado, duplo, gatefold",
+   "color": "preto",
+   "stock": 1,
+   "url": "https://moocadiscos.com.br/produtos/dream-theater-falling-into-infinity-ndei2/",
+   "old": 460.0,
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     420.0
+    ]
+   ]
+  },
+  {
+   "id": "m1vrki",
+   "artist": "Queen",
+   "title": "Sheer Heart Attack",
+   "genre": "Rock clássico",
+   "store": "Mooca Discos",
+   "price": 290.0,
+   "pix": 275.5,
+   "ed": "Importado",
+   "color": "preto",
+   "stock": 1,
+   "url": "https://moocadiscos.com.br/produtos/queen-sheer-heart-attack-1vrki/",
+   "old": 320.0,
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     290.0
+    ]
+   ]
+  },
+  {
+   "id": "m104d9",
+   "artist": "Small Faces",
+   "title": "Ogdens' Nut Gone Flake",
+   "genre": "Rock clássico",
+   "store": "Mooca Discos",
+   "price": 390.0,
+   "pix": 370.5,
+   "ed": "Importado",
+   "color": "preto",
+   "stock": 1,
+   "url": "https://moocadiscos.com.br/produtos/small-faces-ogdens-nut-gone-flake-104d9/",
+   "old": 450.0,
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     390.0
+    ]
+   ]
+  },
+  {
+   "id": "m6keif",
+   "artist": "David Bowie",
+   "title": "Lodger",
+   "genre": "Rock clássico",
+   "store": "Mooca Discos",
+   "price": 295.0,
+   "pix": 280.25,
+   "ed": "Importado",
+   "color": "preto",
+   "stock": 1,
+   "url": "https://moocadiscos.com.br/produtos/david-bowie-lodger-6keif/",
+   "old": 330.0,
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     295.0
+    ]
+   ]
+  },
+  {
+   "id": "mmebun",
+   "artist": "Blue Öyster Cult",
+   "title": "Ghost Stories",
+   "genre": "Rock clássico",
+   "store": "Mooca Discos",
+   "price": 350.0,
+   "pix": 332.5,
+   "ed": "Importado",
+   "color": "preto",
+   "stock": 2,
+   "url": "https://moocadiscos.com.br/produtos/blue-oyster-cult-ghost-staries-mebun/",
+   "old": 390.0,
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     350.0
+    ]
+   ]
+  },
+  {
+   "id": "m1sftz",
+   "artist": "The Libertines",
+   "title": "Anthems for Doomed Youth",
+   "genre": "Alternativo e indie",
+   "store": "Mooca Discos",
+   "price": 255.0,
+   "pix": 242.25,
+   "ed": "Importado",
+   "color": "preto",
+   "stock": 1,
+   "url": "https://moocadiscos.com.br/produtos/the-libertines-anthems-for-doomed-youth-1sftz/",
+   "old": 300.0,
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     255.0
+    ]
+   ]
+  },
+  {
+   "id": "m1qns6",
+   "artist": "Echo & the Bunnymen",
+   "title": "Porcupine",
+   "genre": "Alternativo e indie",
+   "store": "Mooca Discos",
+   "price": 300.0,
+   "pix": 285.0,
+   "ed": "Importado, 180 g, remasterizado",
+   "color": "preto",
+   "stock": 1,
+   "url": "https://moocadiscos.com.br/produtos/echo-the-bunnymen-porcupine-1qns6/",
+   "old": 330.0,
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     300.0
+    ]
+   ]
+  },
+  {
+   "id": "m6ekw2",
+   "artist": "Iggy and the Stooges",
+   "title": "Raw Power",
+   "genre": "Punk e hardcore",
+   "store": "Mooca Discos",
+   "price": 420.0,
+   "pix": 399.0,
+   "ed": "Importado, duplo, gatefold, livreto",
+   "color": "preto",
+   "stock": 1,
+   "url": "https://moocadiscos.com.br/produtos/iggy-and-the-stooges-raw-power-6ekw2/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     420.0
+    ]
+   ]
+  },
+  {
+   "id": "mhnxcl",
+   "artist": "Ramones",
+   "title": "Subterranean Jungle",
+   "genre": "Punk e hardcore",
+   "store": "Mooca Discos",
+   "price": 360.0,
+   "pix": 342.0,
+   "ed": "Importado",
+   "color": "preto",
+   "stock": 1,
+   "url": "https://moocadiscos.com.br/produtos/ramones-subterranean-jungle-hnxcl/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     360.0
+    ]
+   ]
+  },
+  {
+   "id": "m1p51m",
+   "artist": "Jane's Addiction",
+   "title": "Nothing's Shocking",
+   "genre": "Alternativo e indie",
+   "store": "Mooca Discos",
+   "price": 315.0,
+   "pix": 299.25,
+   "ed": "Importado",
+   "color": "preto",
+   "stock": 1,
+   "url": "https://moocadiscos.com.br/produtos/janes-addiction-nothings-shocking-1p51m/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     315.0
+    ]
+   ]
+  },
+  {
+   "id": "l989e5c",
+   "artist": "Budang",
+   "title": "Magia",
+   "genre": "Punk e hardcore",
+   "store": "Locomotiva Discos",
+   "price": 230.0,
+   "ed": "Nacional, selo Laja",
+   "color": "preto",
+   "url": "https://www.locomotivadiscos.com.br/pd-989e5c-lp-budang-magia-novo-lacrado.html",
+   "br": true,
+   "press": 2026,
+   "sc": true,
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     230.0
+    ]
+   ]
+  },
+  {
+   "id": "l989e5a",
+   "artist": "Budang",
+   "title": "Antologia",
+   "genre": "Punk e hardcore",
+   "store": "Locomotiva Discos",
+   "price": 230.0,
+   "ed": "Nacional, selo Laja, 2025",
+   "color": "preto",
+   "url": "https://www.locomotivadiscos.com.br/pd-989e5a-lp-budang-antologia-novo-lacrado.html",
+   "br": true,
+   "sc": true,
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     230.0
+    ]
+   ]
+  },
+  {
+   "id": "l989e66",
+   "artist": "Dead Fish",
+   "title": "Vitória",
+   "genre": "Punk e hardcore",
+   "store": "Locomotiva Discos",
+   "price": 290.0,
+   "ed": "Nacional, Voice/Red Star",
+   "color": "preto",
+   "url": "https://www.locomotivadiscos.com.br/pd-989e66-lp-dead-fish-vitoria-novo-lacrado.html",
+   "br": true,
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     290.0
+    ]
+   ]
+  },
+  {
+   "id": "l989e65",
+   "artist": "Dead Fish",
+   "title": "Contra Todos",
+   "genre": "Punk e hardcore",
+   "store": "Locomotiva Discos",
+   "price": 290.0,
+   "ed": "Nacional, Deck/Polysom",
+   "color": "preto",
+   "url": "https://www.locomotivadiscos.com.br/pd-989e65-lp-dead-fish-contra-todos-novo-lacrado.html",
+   "br": true,
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     290.0
+    ]
+   ]
+  },
+  {
+   "id": "l989e0a",
+   "artist": "Confronto",
+   "title": "The Insurrection",
+   "genre": "Punk e hardcore",
+   "store": "Locomotiva Discos",
+   "price": 195.0,
+   "ed": "Nacional, vinil laranja",
+   "color": "laranja",
+   "url": "https://www.locomotivadiscos.com.br/pd-989e0a-lp-confronto-the-insurrection-vinil-laranja-novo-lacrado.html",
+   "br": true,
+   "press": 2026,
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     195.0
+    ]
+   ]
+  },
+  {
+   "id": "l989e08",
+   "artist": "Guerra Total",
+   "title": "Nada a Temer, Tudo a Conquistar",
+   "genre": "Punk e hardcore",
+   "store": "Locomotiva Discos",
+   "price": 170.0,
+   "ed": "Nacional, selo Galafoice",
+   "color": "preto",
+   "url": "https://www.locomotivadiscos.com.br/pd-989e08-lp-guerra-total-nada-a-temer-tudo-a-conquistar-novo-lacrado.html",
+   "br": true,
+   "press": 2026,
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     170.0
+    ]
+   ]
+  },
+  {
+   "id": "l988140",
+   "artist": "Questions",
+   "title": "Resista!",
+   "genre": "Punk e hardcore",
+   "store": "Locomotiva Discos",
+   "price": 170.0,
+   "ed": "Nacional, selo TGR",
+   "color": "preto",
+   "url": "https://www.locomotivadiscos.com.br/pd-988140-lp-questions-resista-novo-lacrado.html",
+   "br": true,
+   "press": 2026,
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     170.0
+    ]
+   ]
+  },
+  {
+   "id": "l9841ce",
+   "artist": "Street Bulldogs",
+   "title": "Unlucky Days",
+   "genre": "Punk e hardcore",
+   "store": "Locomotiva Discos",
+   "price": 260.0,
+   "ed": "Nacional, vinil vermelho",
+   "color": "vermelho",
+   "url": "https://www.locomotivadiscos.com.br/pd-9841ce-lp-street-bulldogs-unlucky-days-2003-2026-colorido-novo.html",
+   "br": true,
+   "press": 2026,
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     260.0
+    ]
+   ]
+  },
+  {
+   "id": "l986b9a",
+   "artist": "Bad Brains",
+   "title": "Bad Brains",
+   "genre": "Punk e hardcore",
+   "store": "Locomotiva Discos",
+   "price": 270.0,
+   "ed": "Importado, vinil amarelo, 2021",
+   "color": "amarelo",
+   "url": "https://www.locomotivadiscos.com.br/pd-986b9a-lp-bad-brains-bad-brains-banana-peel-yellow-novo-lacrado.html",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     270.0
+    ]
+   ]
+  },
+  {
+   "id": "l9859c8",
+   "artist": "Fugazi",
+   "title": "End Hits",
+   "genre": "Punk e hardcore",
+   "store": "Locomotiva Discos",
+   "price": 260.0,
+   "ed": "Importado, Dischord",
+   "color": "preto",
+   "url": "https://www.locomotivadiscos.com.br/pd-9859c8-lp-fugazi-end-hits-imp-novo-lacrado.html",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     260.0
+    ]
+   ]
+  },
+  {
+   "id": "l984eab",
+   "artist": "Bad Religion",
+   "title": "The Empire Strikes First",
+   "genre": "Punk e hardcore",
+   "store": "Locomotiva Discos",
+   "price": 250.0,
+   "ed": "Importado, Epitaph",
+   "color": "preto",
+   "url": "https://www.locomotivadiscos.com.br/pd-984eab-lp-bad-religion-the-empire-strikes-first-novo-lacrado.html",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     250.0
+    ]
+   ]
+  },
+  {
+   "id": "l98711f",
+   "artist": "D.O.A.",
+   "title": "Hardcore 81",
+   "genre": "Punk e hardcore",
+   "store": "Locomotiva Discos",
+   "price": 240.0,
+   "ed": "Importado, vinil vermelho, 40 anos",
+   "color": "vermelho",
+   "url": "https://www.locomotivadiscos.com.br/pd-98711f-lp-d-o-a-hardcore-81-vinil-vermelho-novo-lacrado-imp.html",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     240.0
+    ]
+   ]
+  },
+  {
+   "id": "l9890bd",
+   "artist": "Sepultura",
+   "title": "The Cloud of Unknowing",
+   "genre": "Metal",
+   "store": "Locomotiva Discos",
+   "price": 260.0,
+   "ed": "EP nacional, gatefold, lado B gravado a laser",
+   "color": "preto",
+   "url": "https://www.locomotivadiscos.com.br/pd-9890bd-lp-sepultura-the-cloud-of-unkowing-ep-novo-lacrado.html",
+   "br": true,
+   "press": 2026,
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     260.0
+    ]
+   ]
+  },
+  {
+   "id": "l9836e3",
+   "artist": "Sarcófago",
+   "title": "I.N.R.I.",
+   "genre": "Metal",
+   "store": "Locomotiva Discos",
+   "price": 295.0,
+   "ed": "Nacional, vinil laranja, gatefold",
+   "color": "laranja",
+   "url": "https://www.locomotivadiscos.com.br/pd-9836e3-lp-sarcofago-inri-special-collector-s-edition-laranja-nov-lac.html",
+   "br": true,
+   "press": 2026,
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     295.0
+    ]
+   ]
+  },
+  {
+   "id": "l989b7d",
+   "artist": "Attomica",
+   "title": "Attomica",
+   "genre": "Metal",
+   "store": "Locomotiva Discos",
+   "price": 260.0,
+   "ed": "Nacional, vinil amarelo, pôster, 150 cópias",
+   "color": "amarelo",
+   "url": "https://www.locomotivadiscos.com.br/pd-989b7d-lp-attomica-attomica-vinil-amarelo-translucido-c-poster-novo.html",
+   "br": true,
+   "press": 2026,
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     260.0
+    ]
+   ]
+  },
+  {
+   "id": "l989e09",
+   "artist": "Catacomb Voices",
+   "title": "Rotten Flesh",
+   "genre": "Metal",
+   "store": "Locomotiva Discos",
+   "price": 170.0,
+   "ed": "Nacional, selo Galafoice",
+   "color": "preto",
+   "url": "https://www.locomotivadiscos.com.br/pd-989e09-lp-catacomb-voices-rotten-flesh-novo-lacrado.html",
+   "br": true,
+   "press": 2026,
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     170.0
+    ]
+   ]
+  },
+  {
+   "id": "l9866f1",
+   "artist": "Sacred Reich",
+   "title": "The American Way",
+   "genre": "Metal",
+   "store": "Locomotiva Discos",
+   "price": 220.0,
+   "ed": "Nacional, gatefold, remasterizado",
+   "color": "preto",
+   "url": "https://www.locomotivadiscos.com.br/pd-9866f1-lp-sacred-reich-the-american-way-capa-dupla-novo-lacrado.html",
+   "press": 2026,
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     220.0
+    ]
+   ]
+  },
+  {
+   "id": "l989b7c",
+   "artist": "Cannibal Corpse",
+   "title": "Eaten Back to Life",
+   "genre": "Metal",
+   "store": "Locomotiva Discos",
+   "price": 270.0,
+   "ed": "Nacional, vinil amarelo, 300 cópias, 2024",
+   "color": "amarelo",
+   "url": "https://www.locomotivadiscos.com.br/pd-989b7c-lp-cannibal-corpse-eaten-back-to-life-vinil-amarelo-translucido.html",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     270.0
+    ]
+   ]
+  },
+  {
+   "id": "l989e04",
+   "artist": "Tony Iommi",
+   "title": "From the Dark",
+   "genre": "Metal",
+   "store": "Locomotiva Discos",
+   "price": 365.0,
+   "ed": "Importado, duplo, 45 rpm",
+   "color": "preto",
+   "url": "https://www.locomotivadiscos.com.br/pd-989e04-lp-tony-iommi-from-the-dark-2xlps-capa-dupla-vazada-nov-lac.html",
+   "press": 2026,
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     365.0
+    ]
+   ]
+  },
+  {
+   "id": "l989a56",
+   "artist": "Godflesh",
+   "title": "Purge",
+   "genre": "Metal",
+   "store": "Locomotiva Discos",
+   "price": 230.0,
+   "ed": "Importado, 2023",
+   "color": "preto",
+   "url": "https://www.locomotivadiscos.com.br/pd-989a56-lp-godflesh-purge-novo-lacrado.html",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     230.0
+    ]
+   ]
+  },
+  {
+   "id": "l989dec",
+   "artist": "DIIV",
+   "title": "Zirp!",
+   "genre": "Alternativo e indie",
+   "store": "Locomotiva Discos",
+   "price": 295.0,
+   "ed": "Importado, Fantasy",
+   "color": "preto",
+   "url": "https://www.locomotivadiscos.com.br/pd-989dec-lp-diiv-zirp-novo-lacrado.html",
+   "press": 2026,
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     295.0
+    ]
+   ]
+  },
+  {
+   "id": "l989dee",
+   "artist": "Iceage",
+   "title": "For Love of Grace & the Hereafter",
+   "genre": "Alternativo e indie",
+   "store": "Locomotiva Discos",
+   "price": 260.0,
+   "ed": "Importado, Mexican Summer",
+   "color": "preto",
+   "url": "https://www.locomotivadiscos.com.br/pd-989dee-lp-iceage-for-love-of-grace-the-hereafter-novo-lacrado.html",
+   "press": 2026,
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     260.0
+    ]
+   ]
+  },
+  {
+   "id": "l98984e",
+   "artist": "Supercordas",
+   "title": "Seres Verdes ao Redor",
+   "genre": "Alternativo e indie",
+   "store": "Locomotiva Discos",
+   "price": 195.0,
+   "ed": "Nacional, vinil verde",
+   "color": "verde",
+   "url": "https://www.locomotivadiscos.com.br/pd-98984e-lp-supercordas-seres-verdes-ao-redor-vinil-verde-novo-lacrado.html",
+   "br": true,
+   "press": 2026,
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     195.0
+    ]
+   ]
+  },
+  {
+   "id": "l989df5",
+   "artist": "Mopho",
+   "title": "Vol. 3",
+   "genre": "Alternativo e indie",
+   "store": "Locomotiva Discos",
+   "price": 230.0,
+   "ed": "Nacional, vinil marmorizado, 2024",
+   "color": "marmore",
+   "url": "https://www.locomotivadiscos.com.br/pd-989df5-lp-mopho-vol-3-colorido-marmorizado-novo-lacrado.html",
+   "br": true,
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     230.0
+    ]
+   ]
+  },
+  {
+   "id": "l989ded",
+   "artist": "Alice in Chains",
+   "title": "Dirt",
+   "genre": "Alternativo e indie",
+   "store": "Locomotiva Discos",
+   "price": 370.0,
+   "ed": "Importado, duplo, 2022",
+   "color": "preto",
+   "url": "https://www.locomotivadiscos.com.br/pd-989ded-lp-alice-in-chains-dirt-2xlps-novo-lacrado.html",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     370.0
+    ]
+   ]
+  },
+  {
+   "id": "l989d53",
+   "artist": "The Stone Roses",
+   "title": "The Stone Roses",
+   "genre": "Alternativo e indie",
+   "store": "Locomotiva Discos",
+   "price": 280.0,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.locomotivadiscos.com.br/pd-989d53-lp-the-stone-roses-the-stone-roses-novo-lacrado.html",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     280.0
+    ]
+   ]
+  },
+  {
+   "id": "l989de7",
+   "artist": "Pulp",
+   "title": "More",
+   "genre": "Alternativo e indie",
+   "store": "Locomotiva Discos",
+   "price": 295.0,
+   "ed": "Importado, Rough Trade",
+   "color": "preto",
+   "url": "https://www.locomotivadiscos.com.br/pd-989de7-lp-pulp-more-novo-lacradp-imp.html",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     295.0
+    ]
+   ]
+  },
+  {
+   "id": "l984e8f",
+   "artist": "Weezer",
+   "title": "Pinkerton",
+   "genre": "Alternativo e indie",
+   "store": "Locomotiva Discos",
+   "price": 295.0,
+   "ed": "Importado, Geffen",
+   "color": "preto",
+   "url": "https://www.locomotivadiscos.com.br/pd-984e8f-lp-weezer-pinkerton-novo-lacrado.html",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     295.0
+    ]
+   ]
+  },
+  {
+   "id": "l98967f",
+   "artist": "Quicksand",
+   "title": "Interiors",
+   "genre": "Punk e hardcore",
+   "store": "Locomotiva Discos",
+   "price": 230.0,
+   "ed": "Importado, 2025",
+   "color": "preto",
+   "url": "https://www.locomotivadiscos.com.br/pd-98967f-lp-quicksand-interiors-imp-novo-lacrado.html",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     230.0
+    ]
+   ]
+  },
+  {
+   "id": "l989d55",
+   "artist": "The Black Crowes",
+   "title": "The Southern Harmony and Musical Companion",
+   "genre": "Rock clássico",
+   "store": "Locomotiva Discos",
+   "price": 295.0,
+   "ed": "Importado, 2025",
+   "color": "preto",
+   "url": "https://www.locomotivadiscos.com.br/pd-989d55-lp-the-black-crowes-the-southern-harmony-and-musical-novo-lacrado.html",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     295.0
+    ]
+   ]
+  },
+  {
+   "id": "l985226",
+   "artist": "AC/DC",
+   "title": "Stiff Upper Lip",
+   "genre": "Metal",
+   "store": "Locomotiva Discos",
+   "price": 290.0,
+   "ed": "Importado, Columbia",
+   "color": "preto",
+   "url": "https://www.locomotivadiscos.com.br/pd-985226-lp-ac-dc-stiff-upper-lip-novo-lacrado-ac-dc.html",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     290.0
+    ]
+   ]
+  }
+ ]
+}
