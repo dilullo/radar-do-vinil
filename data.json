@@ -1,17 +1,35 @@
 {
  "updated": "2026-12-23",
- "time": "13h30",
+ "time": "14h",
  "launched": "2026-12-23",
  "pick": {
-  "id": "u1903",
-  "why": "O disco de estreia, de 1989. Na Locomotiva, o mesmo título sai por R$ 280."
+  "id": "l989e5c",
+  "why": "A estreia da banda de hardcore de Florianópolis, em prensagem nacional de 2026.",
+  "spotify": "54F3J7sAKHvr2gIRoTUVUG"
  },
  "news": [
-  "Estreia do radar, com discos novos de rock em três lojas.",
+  "Quatro lojas novas no radar: Mundo Vinyl, Maleta, Vinil Records e Doze.",
+  "A Maleta traz rock argentino, de Serú Girán a Soda Stereo.",
   "A Universal está com importados de rock a R$ 189,90.",
   "Budang, de Florianópolis, tem dois LPs à venda na Locomotiva."
  ],
  "compare": [
+  {
+   "artist": "Chico Science & Nação Zumbi",
+   "title": "Afrociberdelia",
+   "rows": [
+    [
+     "Maleta",
+     220,
+     "t-lp-chico-science-e-nacao-zumbi-afrociberdelia"
+    ],
+    [
+     "Vinil Records",
+     399,
+     "v-chico-science-nacao-zumbi-afrociberdelia-lacrado-o"
+    ]
+   ]
+  },
   {
    "artist": "Blondie",
    "title": "Blondie",
@@ -25,6 +43,22 @@
      "Mooca",
      340,
      "https://moocadiscos.com.br/produtos/blondie-blondie-15hrg/"
+    ]
+   ]
+  },
+  {
+   "artist": "Raul Seixas",
+   "title": "Krig-ha, Bandolo!",
+   "rows": [
+    [
+     "Maleta",
+     270,
+     "t-lp-raul-seixas-krig-ha-bandolo"
+    ],
+    [
+     "Vinil Records",
+     399,
+     "v-raul-seixas-krig-ha-bandalo-3"
     ]
    ]
   },
@@ -45,6 +79,22 @@
    ]
   },
   {
+   "artist": "U2",
+   "title": "Carnaval de Luz",
+   "rows": [
+    [
+     "Maleta",
+     430,
+     "https://maletadiscos.com/produtos/lp-u2-carnaval-de-luz-1fj9v/"
+    ],
+    [
+     "Mundo Vinyl",
+     528,
+     "https://mundovinyl.com.br/produto/u2-carnaval-de-luz/"
+    ]
+   ]
+  },
+  {
    "artist": "Nine Inch Nails",
    "title": "Pretty Hate Machine",
    "rows": [
@@ -57,22 +107,6 @@
      "Locomotiva",
      280,
      "https://www.locomotivadiscos.com.br/pd-9859cf-lp-nine-inch-nails-pretty-haye-machine-imp-novo-lacrado.html"
-    ]
-   ]
-  },
-  {
-   "artist": "The Libertines",
-   "title": "Anthems for Doomed Youth",
-   "rows": [
-    [
-     "Universal",
-     189.9,
-     "u8608"
-    ],
-    [
-     "Mooca",
-     255,
-     "m1sftz"
     ]
    ]
   }
@@ -1787,6 +1821,1231 @@
      290.0
     ]
    ]
+  },
+  {
+   "id": "w-jefferson-airplane-surrealistic-pillow-2",
+   "artist": "Jefferson Airplane",
+   "title": "Surrealistic Pillow",
+   "genre": "Rock clássico",
+   "store": "Mundo Vinyl",
+   "price": 335.0,
+   "ed": "Novo",
+   "color": "preto",
+   "url": "https://mundovinyl.com.br/produto/jefferson-airplane-surrealistic-pillow-2/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     335.0
+    ]
+   ],
+   "pix": 308.2
+  },
+  {
+   "id": "w-the-doors-the-soft-parade-3",
+   "artist": "The Doors",
+   "title": "The Soft Parade",
+   "genre": "Rock clássico",
+   "store": "Mundo Vinyl",
+   "price": 299.0,
+   "ed": "Novo",
+   "color": "preto",
+   "url": "https://mundovinyl.com.br/produto/the-doors-the-soft-parade-3/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     299.0
+    ]
+   ],
+   "pix": 275.08
+  },
+  {
+   "id": "w-rush-hold-your-fire",
+   "artist": "Rush",
+   "title": "Hold Your Fire",
+   "genre": "Rock clássico",
+   "store": "Mundo Vinyl",
+   "price": 376.0,
+   "ed": "Novo",
+   "color": "preto",
+   "url": "https://mundovinyl.com.br/produto/rush-hold-your-fire/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     376.0
+    ]
+   ],
+   "pix": 345.92
+  },
+  {
+   "id": "w-king-crimson-discipline-40th-anniversary",
+   "artist": "King Crimson",
+   "title": "Discipline",
+   "genre": "Rock clássico",
+   "store": "Mundo Vinyl",
+   "price": 358.0,
+   "ed": "Edição de 40 anos",
+   "color": "preto",
+   "url": "https://mundovinyl.com.br/produto/king-crimson-discipline-40th-anniversary/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     358.0
+    ]
+   ],
+   "pix": 329.36
+  },
+  {
+   "id": "w-pink-floyd-meddle-orange-marbled-vinyl",
+   "artist": "Pink Floyd",
+   "title": "Meddle",
+   "genre": "Rock clássico",
+   "store": "Mundo Vinyl",
+   "price": 345.0,
+   "ed": "Vinil laranja marmorizado",
+   "color": "laranja",
+   "url": "https://mundovinyl.com.br/produto/pink-floyd-meddle-orange-marbled-vinyl/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     345.0
+    ]
+   ],
+   "pix": 317.4
+  },
+  {
+   "id": "w-queen-a-day-at-the-races",
+   "artist": "Queen",
+   "title": "A Day at the Races",
+   "genre": "Rock clássico",
+   "store": "Mundo Vinyl",
+   "price": 318.0,
+   "ed": "Novo",
+   "color": "preto",
+   "url": "https://mundovinyl.com.br/produto/queen-a-day-at-the-races/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     318.0
+    ]
+   ],
+   "pix": 292.56
+  },
+  {
+   "id": "w-joe-bonamassa-breakthrough-crystal-blue-marble-vinyl",
+   "artist": "Joe Bonamassa",
+   "title": "Breakthrough",
+   "genre": "Rock clássico",
+   "store": "Mundo Vinyl",
+   "price": 299.0,
+   "ed": "Vinil azul marmorizado",
+   "color": "azul",
+   "url": "https://mundovinyl.com.br/produto/joe-bonamassa-breakthrough-crystal-blue-marble-vinyl/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     299.0
+    ]
+   ],
+   "old": 370.0,
+   "pix": 275.08
+  },
+  {
+   "id": "w-paramore-riot",
+   "artist": "Paramore",
+   "title": "Riot!",
+   "genre": "Alternativo e indie",
+   "store": "Mundo Vinyl",
+   "price": 309.0,
+   "ed": "Novo",
+   "color": "preto",
+   "url": "https://mundovinyl.com.br/produto/paramore-riot/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     309.0
+    ]
+   ],
+   "pix": 284.28
+  },
+  {
+   "id": "w-muse-the-wow-signal-milky-clear-vinyl",
+   "artist": "Muse",
+   "title": "The Wow! Signal",
+   "genre": "Alternativo e indie",
+   "store": "Mundo Vinyl",
+   "price": 275.0,
+   "ed": "Vinil transparente, ponta da capa amassada",
+   "color": "branco",
+   "url": "https://mundovinyl.com.br/produto/muse-the-wow-signal-milky-clear-vinyl/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     275.0
+    ]
+   ],
+   "old": 342.0,
+   "pix": 253.0
+  },
+  {
+   "id": "w-geese-3d-country",
+   "artist": "Geese",
+   "title": "3D Country",
+   "genre": "Alternativo e indie",
+   "store": "Mundo Vinyl",
+   "price": 335.0,
+   "ed": "Novo",
+   "color": "preto",
+   "url": "https://mundovinyl.com.br/produto/geese-3d-country/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     335.0
+    ]
+   ],
+   "pix": 308.2
+  },
+  {
+   "id": "w-king-gizzard-and-the-lizard-wizard-teenage-gizzard-yellow-magenta-vinyl",
+   "artist": "King Gizzard & the Lizard Wizard",
+   "title": "Teenage Gizzard",
+   "genre": "Alternativo e indie",
+   "store": "Mundo Vinyl",
+   "price": 239.0,
+   "ed": "Vinil amarelo e magenta",
+   "color": "amarelo",
+   "url": "https://mundovinyl.com.br/produto/king-gizzard-and-the-lizard-wizard-teenage-gizzard-yellow-magenta-vinyl/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     239.0
+    ]
+   ],
+   "old": 293.0,
+   "pix": 219.88
+  },
+  {
+   "id": "w-jeff-buckley-gary-lucas-songs-to-no-one-1991-1992-2lps-blue-white-vinyl",
+   "artist": "Jeff Buckley & Gary Lucas",
+   "title": "Songs to No One",
+   "genre": "Alternativo e indie",
+   "store": "Mundo Vinyl",
+   "price": 372.0,
+   "ed": "Duplo, vinil azul e branco",
+   "color": "azul",
+   "url": "https://mundovinyl.com.br/produto/jeff-buckley-gary-lucas-songs-to-no-one-1991-1992-2lps-blue-white-vinyl/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     372.0
+    ]
+   ],
+   "old": 495.0,
+   "pix": 342.24
+  },
+  {
+   "id": "w-alabama-shakes-sound-color-deluxe-edition",
+   "artist": "Alabama Shakes",
+   "title": "Sound & Color",
+   "genre": "Alternativo e indie",
+   "store": "Mundo Vinyl",
+   "price": 345.0,
+   "ed": "Edição deluxe",
+   "color": "preto",
+   "url": "https://mundovinyl.com.br/produto/alabama-shakes-sound-color-deluxe-edition/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     345.0
+    ]
+   ],
+   "old": 459.0,
+   "pix": 317.4
+  },
+  {
+   "id": "w-movements-feel-something",
+   "artist": "Movements",
+   "title": "Feel Something",
+   "genre": "Alternativo e indie",
+   "store": "Mundo Vinyl",
+   "price": 299.0,
+   "ed": "Novo",
+   "color": "preto",
+   "url": "https://mundovinyl.com.br/produto/movements-feel-something/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     299.0
+    ]
+   ],
+   "pix": 275.08
+  },
+  {
+   "id": "w-the-baggios-brutown-disco-marrom-marmorizado",
+   "artist": "The Baggios",
+   "title": "Brutown",
+   "genre": "Alternativo e indie",
+   "store": "Mundo Vinyl",
+   "price": 256.0,
+   "ed": "Vinil marrom marmorizado",
+   "color": "marrom",
+   "url": "https://mundovinyl.com.br/produto/the-baggios-brutown-disco-marrom-marmorizado/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     256.0
+    ]
+   ],
+   "pix": 235.52,
+   "br": true
+  },
+  {
+   "id": "w-amyl-and-the-sniffers-amyl-and-the-sniffers",
+   "artist": "Amyl and the Sniffers",
+   "title": "Amyl and the Sniffers",
+   "genre": "Punk e hardcore",
+   "store": "Mundo Vinyl",
+   "price": 230.0,
+   "ed": "Novo",
+   "color": "preto",
+   "url": "https://mundovinyl.com.br/produto/amyl-and-the-sniffers-amyl-and-the-sniffers/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     230.0
+    ]
+   ],
+   "pix": 211.6
+  },
+  {
+   "id": "w-descendents-everything-sucks",
+   "artist": "Descendents",
+   "title": "Everything Sucks",
+   "genre": "Punk e hardcore",
+   "store": "Mundo Vinyl",
+   "price": 275.0,
+   "ed": "Novo",
+   "color": "preto",
+   "url": "https://mundovinyl.com.br/produto/descendents-everything-sucks/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     275.0
+    ]
+   ],
+   "pix": 253.0
+  },
+  {
+   "id": "w-iron-maiden-virtual-xi",
+   "artist": "Iron Maiden",
+   "title": "Virtual XI",
+   "genre": "Metal",
+   "store": "Mundo Vinyl",
+   "price": 476.0,
+   "ed": "Novo",
+   "color": "preto",
+   "url": "https://mundovinyl.com.br/produto/iron-maiden-virtual-xi/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     476.0
+    ]
+   ],
+   "pix": 437.92
+  },
+  {
+   "id": "w-sepultura-arise",
+   "artist": "Sepultura",
+   "title": "Arise",
+   "genre": "Metal",
+   "store": "Mundo Vinyl",
+   "price": 476.0,
+   "ed": "Novo",
+   "color": "preto",
+   "url": "https://mundovinyl.com.br/produto/sepultura-arise/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     476.0
+    ]
+   ],
+   "pix": 437.92,
+   "br": true
+  },
+  {
+   "id": "w-constrito-um-fio-de-vida-no-circulo-da-morte-disco-marrom-chocolate",
+   "artist": "Constrito",
+   "title": "Um Fio de Vida no Círculo da Morte",
+   "genre": "Metal",
+   "store": "Mundo Vinyl",
+   "price": 198.0,
+   "ed": "Vinil marrom",
+   "color": "marrom",
+   "url": "https://mundovinyl.com.br/produto/constrito-um-fio-de-vida-no-circulo-da-morte-disco-marrom-chocolate/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     198.0
+    ]
+   ],
+   "pix": 182.16,
+   "br": true
+  },
+  {
+   "id": "t-lp-system-of-a-down-toxicity-compacto-1uxf5",
+   "artist": "System of a Down",
+   "title": "Toxicity",
+   "genre": "Metal",
+   "store": "Maleta Discos",
+   "price": 350.0,
+   "ed": "Com compacto",
+   "color": "preto",
+   "url": "https://maletadiscos.com/produtos/lp-system-of-a-down-toxicity-compacto-1uxf5/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     350.0
+    ]
+   ]
+  },
+  {
+   "id": "t-lp-system-of-a-down-mezmerize-ihk0e",
+   "artist": "System of a Down",
+   "title": "Mezmerize",
+   "genre": "Metal",
+   "store": "Maleta Discos",
+   "price": 320.0,
+   "ed": "Novo",
+   "color": "preto",
+   "url": "https://maletadiscos.com/produtos/lp-system-of-a-down-mezmerize-ihk0e/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     320.0
+    ]
+   ]
+  },
+  {
+   "id": "t-lp-linkin-park-from-zero-turquesa",
+   "artist": "Linkin Park",
+   "title": "From Zero",
+   "genre": "Metal",
+   "store": "Maleta Discos",
+   "price": 260.0,
+   "ed": "Vinil turquesa",
+   "color": "azul",
+   "url": "https://maletadiscos.com/produtos/lp-linkin-park-from-zero-turquesa/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     260.0
+    ]
+   ]
+  },
+  {
+   "id": "t-lp-fontaines-d-c-romance-v90el",
+   "artist": "Fontaines D.C.",
+   "title": "Romance",
+   "genre": "Alternativo e indie",
+   "store": "Maleta Discos",
+   "price": 350.0,
+   "ed": "Novo",
+   "color": "preto",
+   "url": "https://maletadiscos.com/produtos/lp-fontaines-d-c-romance-v90el/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     350.0
+    ]
+   ]
+  },
+  {
+   "id": "t-lp-queens-of-the-stone-age-songs-for-the-deaf-duplo-c6z50",
+   "artist": "Queens of the Stone Age",
+   "title": "Songs for the Deaf",
+   "genre": "Alternativo e indie",
+   "store": "Maleta Discos",
+   "price": 450.0,
+   "ed": "Duplo",
+   "color": "preto",
+   "url": "https://maletadiscos.com/produtos/lp-queens-of-the-stone-age-songs-for-the-deaf-duplo-c6z50/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     450.0
+    ]
+   ]
+  },
+  {
+   "id": "t-lp-american-football-american-football-azul-hfxty",
+   "artist": "American Football",
+   "title": "American Football",
+   "genre": "Alternativo e indie",
+   "store": "Maleta Discos",
+   "price": 330.0,
+   "ed": "Vinil azul",
+   "color": "azul",
+   "url": "https://maletadiscos.com/produtos/lp-american-football-american-football-azul-hfxty/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     330.0
+    ]
+   ]
+  },
+  {
+   "id": "t-lp-arctic-monkeys-am",
+   "artist": "Arctic Monkeys",
+   "title": "AM",
+   "genre": "Alternativo e indie",
+   "store": "Maleta Discos",
+   "price": 340.0,
+   "ed": "Novo",
+   "color": "preto",
+   "url": "https://maletadiscos.com/produtos/lp-arctic-monkeys-am/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     340.0
+    ]
+   ]
+  },
+  {
+   "id": "t-lp-temple-of-the-dog-temple-of-the-dog-1919s",
+   "artist": "Temple of the Dog",
+   "title": "Temple of the Dog",
+   "genre": "Alternativo e indie",
+   "store": "Maleta Discos",
+   "price": 350.0,
+   "ed": "Novo",
+   "color": "preto",
+   "url": "https://maletadiscos.com/produtos/lp-temple-of-the-dog-temple-of-the-dog-1919s/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     350.0
+    ]
+   ]
+  },
+  {
+   "id": "t-lp-nirvana-mtv-unplugged-in-new-york",
+   "artist": "Nirvana",
+   "title": "MTV Unplugged in New York",
+   "genre": "Alternativo e indie",
+   "store": "Maleta Discos",
+   "price": 320.0,
+   "ed": "Novo",
+   "color": "preto",
+   "url": "https://maletadiscos.com/produtos/lp-nirvana-mtv-unplugged-in-new-york/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     320.0
+    ]
+   ]
+  },
+  {
+   "id": "t-lp-mad-season-above-duplo",
+   "artist": "Mad Season",
+   "title": "Above",
+   "genre": "Alternativo e indie",
+   "store": "Maleta Discos",
+   "price": 420.0,
+   "ed": "Duplo",
+   "color": "preto",
+   "url": "https://maletadiscos.com/produtos/lp-mad-season-above-duplo/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     420.0
+    ]
+   ]
+  },
+  {
+   "id": "t-lp-supergrass-i-should-coco",
+   "artist": "Supergrass",
+   "title": "I Should Coco",
+   "genre": "Alternativo e indie",
+   "store": "Maleta Discos",
+   "price": 340.0,
+   "ed": "Novo",
+   "color": "preto",
+   "url": "https://maletadiscos.com/produtos/lp-supergrass-i-should-coco/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     340.0
+    ]
+   ]
+  },
+  {
+   "id": "t-lp-ramones-ramones",
+   "artist": "Ramones",
+   "title": "Ramones",
+   "genre": "Punk e hardcore",
+   "store": "Maleta Discos",
+   "price": 290.0,
+   "ed": "Novo",
+   "color": "preto",
+   "url": "https://maletadiscos.com/produtos/lp-ramones-ramones/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     290.0
+    ]
+   ]
+  },
+  {
+   "id": "t-lp-the-runaways-the-best-of-a529n",
+   "artist": "The Runaways",
+   "title": "The Best Of",
+   "genre": "Punk e hardcore",
+   "store": "Maleta Discos",
+   "price": 360.0,
+   "ed": "Novo",
+   "color": "preto",
+   "url": "https://maletadiscos.com/produtos/lp-the-runaways-the-best-of-a529n/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     360.0
+    ]
+   ]
+  },
+  {
+   "id": "t-lp-joan-jett-the-blackhearts-i-love-rock-n-roll-azul-1f0b5",
+   "artist": "Joan Jett & the Blackhearts",
+   "title": "I Love Rock n' Roll",
+   "genre": "Rock clássico",
+   "store": "Maleta Discos",
+   "price": 330.0,
+   "ed": "Vinil azul",
+   "color": "azul",
+   "url": "https://maletadiscos.com/produtos/lp-joan-jett-the-blackhearts-i-love-rock-n-roll-azul-1f0b5/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     330.0
+    ]
+   ]
+  },
+  {
+   "id": "t-lp-seru-giran-la-grasa-de-las-capitales",
+   "artist": "Serú Girán",
+   "title": "La Grasa de las Capitales",
+   "genre": "Rock clássico",
+   "store": "Maleta Discos",
+   "price": 450.0,
+   "ed": "Rock argentino",
+   "color": "preto",
+   "url": "https://maletadiscos.com/produtos/lp-seru-giran-la-grasa-de-las-capitales/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     450.0
+    ]
+   ]
+  },
+  {
+   "id": "t-lp-pescado-rabioso-artaud",
+   "artist": "Pescado Rabioso",
+   "title": "Artaud",
+   "genre": "Rock clássico",
+   "store": "Maleta Discos",
+   "price": 350.0,
+   "ed": "Rock argentino",
+   "color": "preto",
+   "url": "https://maletadiscos.com/produtos/lp-pescado-rabioso-artaud/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     350.0
+    ]
+   ]
+  },
+  {
+   "id": "t-lp-almendra-almendra",
+   "artist": "Almendra",
+   "title": "Almendra",
+   "genre": "Rock clássico",
+   "store": "Maleta Discos",
+   "price": 270.0,
+   "ed": "Rock argentino",
+   "color": "preto",
+   "url": "https://maletadiscos.com/produtos/lp-almendra-almendra/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     270.0
+    ]
+   ]
+  },
+  {
+   "id": "t-lp-invisible-el-jardin-de-los-presentes",
+   "artist": "Invisible",
+   "title": "El Jardín de los Presentes",
+   "genre": "Rock clássico",
+   "store": "Maleta Discos",
+   "price": 270.0,
+   "ed": "Rock argentino",
+   "color": "preto",
+   "url": "https://maletadiscos.com/produtos/lp-invisible-el-jardin-de-los-presentes/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     270.0
+    ]
+   ]
+  },
+  {
+   "id": "t-lp-pappos-blues-vol-3",
+   "artist": "Pappo's Blues",
+   "title": "Vol. 3",
+   "genre": "Rock clássico",
+   "store": "Maleta Discos",
+   "price": 270.0,
+   "ed": "Rock argentino",
+   "color": "preto",
+   "url": "https://maletadiscos.com/produtos/lp-pappos-blues-vol-3/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     270.0
+    ]
+   ]
+  },
+  {
+   "id": "t-lp-charly-garcia-clics-modernos",
+   "artist": "Charly García",
+   "title": "Clics Modernos",
+   "genre": "New wave e pop rock",
+   "store": "Maleta Discos",
+   "price": 320.0,
+   "ed": "Rock argentino",
+   "color": "preto",
+   "url": "https://maletadiscos.com/produtos/lp-charly-garcia-clics-modernos/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     320.0
+    ]
+   ]
+  },
+  {
+   "id": "t-lp-soda-stereo-cancion-animal",
+   "artist": "Soda Stereo",
+   "title": "Canción Animal",
+   "genre": "Alternativo e indie",
+   "store": "Maleta Discos",
+   "price": 270.0,
+   "ed": "Rock argentino",
+   "color": "preto",
+   "url": "https://maletadiscos.com/produtos/lp-soda-stereo-cancion-animal/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     270.0
+    ]
+   ]
+  },
+  {
+   "id": "t-lp-gustavo-cerati-bocanada-duplo",
+   "artist": "Gustavo Cerati",
+   "title": "Bocanada",
+   "genre": "Alternativo e indie",
+   "store": "Maleta Discos",
+   "price": 370.0,
+   "ed": "Duplo, rock argentino",
+   "color": "preto",
+   "url": "https://maletadiscos.com/produtos/lp-gustavo-cerati-bocanada-duplo/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     370.0
+    ]
+   ]
+  },
+  {
+   "id": "t-lp-cachorro-grande-as-proximas-horas-serao-muito-boas-duplo",
+   "artist": "Cachorro Grande",
+   "title": "As Próximas Horas Serão Muito Boas",
+   "genre": "Rock clássico",
+   "store": "Maleta Discos",
+   "price": 320.0,
+   "ed": "Duplo",
+   "color": "preto",
+   "url": "https://maletadiscos.com/produtos/lp-cachorro-grande-as-proximas-horas-serao-muito-boas-duplo/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     320.0
+    ]
+   ],
+   "br": true
+  },
+  {
+   "id": "t-lp-raul-seixas-krig-ha-bandolo",
+   "artist": "Raul Seixas",
+   "title": "Krig-ha, Bandolo!",
+   "genre": "Rock clássico",
+   "store": "Maleta Discos",
+   "price": 270.0,
+   "ed": "Novo",
+   "color": "preto",
+   "url": "https://maletadiscos.com/produtos/lp-raul-seixas-krig-ha-bandolo/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     270.0
+    ]
+   ],
+   "br": true
+  },
+  {
+   "id": "t-lp-secos-e-molhados-secos-e-molhados-1973",
+   "artist": "Secos & Molhados",
+   "title": "Secos & Molhados",
+   "genre": "Rock clássico",
+   "store": "Maleta Discos",
+   "price": 220.0,
+   "ed": "Álbum de 1973",
+   "color": "preto",
+   "url": "https://maletadiscos.com/produtos/lp-secos-e-molhados-secos-e-molhados-1973/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     220.0
+    ]
+   ],
+   "br": true
+  },
+  {
+   "id": "t-grossroadspreto",
+   "artist": "Gross",
+   "title": "Grossroads: Marcelo Gross ao Vivo",
+   "genre": "Rock clássico",
+   "store": "Maleta Discos",
+   "price": 180.0,
+   "ed": "Vinil preto",
+   "color": "preto",
+   "url": "https://maletadiscos.com/produtos/grossroadspreto/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     180.0
+    ]
+   ],
+   "br": true
+  },
+  {
+   "id": "t-lp-chico-science-e-nacao-zumbi-afrociberdelia",
+   "artist": "Chico Science & Nação Zumbi",
+   "title": "Afrociberdelia",
+   "genre": "Alternativo e indie",
+   "store": "Maleta Discos",
+   "price": 220.0,
+   "ed": "Novo",
+   "color": "preto",
+   "url": "https://maletadiscos.com/produtos/lp-chico-science-e-nacao-zumbi-afrociberdelia/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     220.0
+    ]
+   ],
+   "br": true
+  },
+  {
+   "id": "t-relespublica-aovivo",
+   "artist": "Relespública",
+   "title": "Ao Vivo em São Paulo",
+   "genre": "Alternativo e indie",
+   "store": "Maleta Discos",
+   "price": 190.0,
+   "ed": "Vinil branco",
+   "color": "branco",
+   "url": "https://maletadiscos.com/produtos/relespublica-aovivo/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     190.0
+    ]
+   ],
+   "br": true
+  },
+  {
+   "id": "t-lp-frank-jorge-vida-de-verdade",
+   "artist": "Frank Jorge",
+   "title": "Vida de Verdade",
+   "genre": "Alternativo e indie",
+   "store": "Maleta Discos",
+   "price": 180.0,
+   "ed": "Vinil vermelho",
+   "color": "vermelho",
+   "url": "https://maletadiscos.com/produtos/lp-frank-jorge-vida-de-verdade/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     180.0
+    ]
+   ],
+   "br": true
+  },
+  {
+   "id": "t-juliorenyoceano",
+   "artist": "Julio Reny",
+   "title": "Oceano de Bondade",
+   "genre": "Rock clássico",
+   "store": "Maleta Discos",
+   "price": 200.0,
+   "ed": "Novo",
+   "color": "preto",
+   "url": "https://maletadiscos.com/produtos/juliorenyoceano/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     200.0
+    ]
+   ],
+   "br": true
+  },
+  {
+   "id": "t-lp-pata-de-elefante-pata-de-elefante-pre-venda-envio-a-partir-de-janeiro-27-1qj67",
+   "artist": "Pata de Elefante",
+   "title": "Pata de Elefante",
+   "genre": "Alternativo e indie",
+   "store": "Maleta Discos",
+   "price": 179.9,
+   "ed": "Pré-venda, envio a partir de janeiro",
+   "color": "preto",
+   "url": "https://maletadiscos.com/produtos/lp-pata-de-elefante-pata-de-elefante-pre-venda-envio-a-partir-de-janeiro-27-1qj67/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     179.9
+    ]
+   ],
+   "old": 194.9,
+   "br": true
+  },
+  {
+   "id": "t-lp-cansei-de-ser-sexy-cansei-de-ser-sexy-2005-amarelo",
+   "artist": "Cansei de Ser Sexy",
+   "title": "Cansei de Ser Sexy",
+   "genre": "New wave e pop rock",
+   "store": "Maleta Discos",
+   "price": 250.0,
+   "ed": "Vinil amarelo",
+   "color": "amarelo",
+   "url": "https://maletadiscos.com/produtos/lp-cansei-de-ser-sexy-cansei-de-ser-sexy-2005-amarelo/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     250.0
+    ]
+   ],
+   "br": true
+  },
+  {
+   "id": "v-cazuza-por-ai-lacrado",
+   "artist": "Cazuza",
+   "title": "Por Aí...",
+   "genre": "New wave e pop rock",
+   "store": "Vinil Records",
+   "price": 252.9,
+   "ed": "Lacrado",
+   "color": "preto",
+   "url": "https://vinilrecords.com.br/produto/cazuza-por-ai-lacrado/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     252.9
+    ]
+   ],
+   "old": 548.9,
+   "br": true
+  },
+  {
+   "id": "v-raul-seixas-krig-ha-bandalo-3",
+   "artist": "Raul Seixas",
+   "title": "Krig-ha, Bandolo!",
+   "genre": "Rock clássico",
+   "store": "Vinil Records",
+   "price": 399.0,
+   "ed": "Lacrado",
+   "color": "preto",
+   "url": "https://vinilrecords.com.br/produto/raul-seixas-krig-ha-bandalo-3/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     399.0
+    ]
+   ],
+   "old": 599.0,
+   "br": true
+  },
+  {
+   "id": "v-chico-science-nacao-zumbi-afrociberdelia-lacrado-o",
+   "artist": "Chico Science & Nação Zumbi",
+   "title": "Afrociberdelia",
+   "genre": "Alternativo e indie",
+   "store": "Vinil Records",
+   "price": 399.0,
+   "ed": "Lacrado",
+   "color": "preto",
+   "url": "https://vinilrecords.com.br/produto/chico-science-nacao-zumbi-afrociberdelia-lacrado-o/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     399.0
+    ]
+   ],
+   "old": 599.0,
+   "br": true,
+   "stock": 1
+  },
+  {
+   "id": "v-sociedade-da-gra-ordem-kavernista-apresenta-sessao-das-10-lacrado-o",
+   "artist": "Sociedade da Grã-Ordem Kavernista",
+   "title": "Sessão das 10",
+   "genre": "Rock clássico",
+   "store": "Vinil Records",
+   "price": 399.0,
+   "ed": "Lacrado",
+   "color": "preto",
+   "url": "https://vinilrecords.com.br/produto/sociedade-da-gra-ordem-kavernista-apresenta-sessao-das-10-lacrado-o/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     399.0
+    ]
+   ],
+   "old": 599.0,
+   "br": true
+  },
+  {
+   "id": "v-secos-molhados-lacrado-o",
+   "artist": "Secos & Molhados",
+   "title": "Secos & Molhados",
+   "genre": "Rock clássico",
+   "store": "Vinil Records",
+   "price": 319.9,
+   "ed": "Lacrado",
+   "color": "preto",
+   "url": "https://vinilrecords.com.br/produto/secos-molhados-lacrado-o/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     319.9
+    ]
+   ],
+   "old": 399.0,
+   "br": true
+  },
+  {
+   "id": "v-secos-molhados-gravado-ao-vivo-no-maracanazinho-lacrado-o",
+   "artist": "Secos & Molhados",
+   "title": "Ao Vivo no Maracanãzinho",
+   "genre": "Rock clássico",
+   "store": "Vinil Records",
+   "price": 329.9,
+   "ed": "Lacrado",
+   "color": "preto",
+   "url": "https://vinilrecords.com.br/produto/secos-molhados-gravado-ao-vivo-no-maracanazinho-lacrado-o/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     329.9
+    ]
+   ],
+   "old": 439.99,
+   "br": true
+  },
+  {
+   "id": "v-whitesnake-trouble-importado-lacrado-o",
+   "artist": "Whitesnake",
+   "title": "Trouble",
+   "genre": "Rock clássico",
+   "store": "Vinil Records",
+   "price": 438.9,
+   "ed": "Importado, lacrado",
+   "color": "preto",
+   "url": "https://vinilrecords.com.br/produto/whitesnake-trouble-importado-lacrado-o/",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     438.9
+    ]
+   ]
+  },
+  {
+   "id": "d-ac-dc-if-you-want-blood-you-ve-got-it-lp-album-re-rm-180-m-m-4202",
+   "artist": "AC/DC",
+   "title": "If You Want Blood You've Got It",
+   "genre": "Metal",
+   "store": "Doze Cascavel",
+   "price": 400.0,
+   "ed": "Estado novo, 180 g",
+   "color": "preto",
+   "url": "https://www.lojadadoze.com.br/ac-dc-if-you-want-blood-you-ve-got-it-lp-album-re-rm-180-m-m-4202",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     400.0
+    ]
+   ]
+  },
+  {
+   "id": "d-system-of-a-down-system-of-a-down-lp-album-re-m-m-4167",
+   "artist": "System of a Down",
+   "title": "System of a Down",
+   "genre": "Metal",
+   "store": "Doze Cascavel",
+   "price": 380.0,
+   "ed": "Estado novo",
+   "color": "preto",
+   "url": "https://www.lojadadoze.com.br/system-of-a-down-system-of-a-down-lp-album-re-m-m-4167",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     380.0
+    ]
+   ]
+  },
+  {
+   "id": "d-korn-issues-2xlp-album-re-m-m-4134",
+   "artist": "Korn",
+   "title": "Issues",
+   "genre": "Metal",
+   "store": "Doze Cascavel",
+   "price": 440.0,
+   "ed": "Estado novo, duplo",
+   "color": "preto",
+   "url": "https://www.lojadadoze.com.br/korn-issues-2xlp-album-re-m-m-4134",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     440.0
+    ]
+   ]
+  },
+  {
+   "id": "d-mamonas-assassinas-mamonas-assassinas-lp-album-re-spl-m-m-4095",
+   "artist": "Mamonas Assassinas",
+   "title": "Mamonas Assassinas",
+   "genre": "New wave e pop rock",
+   "store": "Doze Cascavel",
+   "price": 390.0,
+   "ed": "Estado novo, vinil splatter",
+   "color": "marmore",
+   "url": "https://www.lojadadoze.com.br/mamonas-assassinas-mamonas-assassinas-lp-album-re-spl-m-m-4095",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     390.0
+    ]
+   ],
+   "br": true
+  },
+  {
+   "id": "d-raul-seixas-a-pedra-do-genesis-lp-album-re-smo-m-m-4091",
+   "artist": "Raul Seixas",
+   "title": "A Pedra do Gênesis",
+   "genre": "Rock clássico",
+   "store": "Doze Cascavel",
+   "price": 360.0,
+   "ed": "Estado novo, vinil fumê",
+   "color": "preto",
+   "url": "https://www.lojadadoze.com.br/raul-seixas-a-pedra-do-genesis-lp-album-re-smo-m-m-4091",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     360.0
+    ]
+   ],
+   "br": true
+  },
+  {
+   "id": "d-biquini-cavadao-cidades-em-torrente-roxo-lp-album-m-m-4088",
+   "artist": "Biquini Cavadão",
+   "title": "Cidades em Torrente",
+   "genre": "New wave e pop rock",
+   "store": "Doze Cascavel",
+   "price": 290.0,
+   "ed": "Estado novo, vinil roxo",
+   "color": "roxo",
+   "url": "https://www.lojadadoze.com.br/biquini-cavadao-cidades-em-torrente-roxo-lp-album-m-m-4088",
+   "first": "2026-12-23",
+   "hist": [
+    [
+     "2026-12-23",
+     290.0
+    ]
+   ],
+   "br": true
   }
  ]
 }
