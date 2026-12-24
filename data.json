@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-23",
- "time": "14h",
+ "updated": "2026-12-24",
+ "time": "8h",
  "launched": "2026-12-23",
  "pick": {
-  "id": "l989e5c",
-  "why": "A estreia da banda de hardcore de Florianópolis, em prensagem nacional de 2026.",
-  "spotify": "54F3J7sAKHvr2gIRoTUVUG"
+  "id": "v-ratos-de-porao-homem-inimigo-do-homem-lacrado-o",
+  "why": "Ratos de Porão lacrado, de R$ 383,90 por R$ 262,90. É o hardcore cruzado com metal que a banda paulistana toca sem pedir licença, e a loja informa só duas cópias.",
+  "spotify": "4sZRhFquqP426wvDgXgJkY"
  },
  "news": [
-  "Quatro lojas novas no radar: Mundo Vinyl, Maleta, Vinil Records e Doze.",
-  "A Maleta traz rock argentino, de Serú Girán a Soda Stereo.",
-  "A Universal está com importados de rock a R$ 189,90.",
-  "Budang, de Florianópolis, tem dois LPs à venda na Locomotiva."
+  "66 discos entraram no radar hoje; nenhum preço mudou na Mooca, na Maleta e na Vinil Records.",
+  "Ratos de Porão lacrado sai 31% mais barato na Vinil Records.",
+  "Sessão das 10, com Raul Seixas, custa R$ 220 na Maleta e R$ 399 na Vinil Records.",
+  "Aguirre, da Argentina, sai de R$ 200 por R$ 150 na Maleta, última peça."
  ],
  "compare": [
   {
@@ -27,6 +27,22 @@
      "Vinil Records",
      399,
      "v-chico-science-nacao-zumbi-afrociberdelia-lacrado-o"
+    ]
+   ]
+  },
+  {
+   "artist": "Sociedade da Grã-Ordem Kavernista",
+   "title": "Sessão das 10",
+   "rows": [
+    [
+     "Maleta",
+     220,
+     "t-lp-sociedade-da-gra-ordem-kavernista-apresenta-sessao-das-10"
+    ],
+    [
+     "Vinil Records",
+     399,
+     "v-sociedade-da-gra-ordem-kavernista-apresenta-sessao-das-10-lacrado-o"
     ]
    ]
   },
@@ -79,34 +95,18 @@
    ]
   },
   {
-   "artist": "U2",
-   "title": "Carnaval de Luz",
+   "artist": "Secos & Molhados",
+   "title": "Secos & Molhados",
    "rows": [
     [
      "Maleta",
-     430,
-     "https://maletadiscos.com/produtos/lp-u2-carnaval-de-luz-1fj9v/"
+     220,
+     "t-lp-secos-e-molhados-secos-e-molhados-1973"
     ],
     [
-     "Mundo Vinyl",
-     528,
-     "https://mundovinyl.com.br/produto/u2-carnaval-de-luz/"
-    ]
-   ]
-  },
-  {
-   "artist": "Nine Inch Nails",
-   "title": "Pretty Hate Machine",
-   "rows": [
-    [
-     "Universal",
-     189.9,
-     "u1903"
-    ],
-    [
-     "Locomotiva",
-     280,
-     "https://www.locomotivadiscos.com.br/pd-9859cf-lp-nine-inch-nails-pretty-haye-machine-imp-novo-lacrado.html"
+     "Vinil Records",
+     319.9,
+     "v-secos-molhados-lacrado-o"
     ]
    ]
   }
@@ -3046,6 +3046,1240 @@
     ]
    ],
    "br": true
+  },
+  {
+   "id": "u7146",
+   "artist": "Elton John",
+   "title": "Captain Fantastic: Live at Wembley 1975",
+   "genre": "Rock clássico",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 249.9,
+   "ed": "Importado, ao vivo",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-elton-john-captain-fantastic-and-the-brown-dirt-cowboy-live-at-midsummer-music-wembley-stadium-1975-importado-7146/p",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u5945",
+   "artist": "Snow Patrol",
+   "title": "The Forest Is the Path: Onwards to the Endless",
+   "genre": "Alternativo e indie",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 199.9,
+   "ed": "Importado, EP de 12\", rosa transparente",
+   "color": "rosa",
+   "url": "https://www.umusicstore.com/vinil-snow-patrol-the-forest-is-the-path-onwards-to-the-endless-12-ep-transparent-pink-exclusivo-importado-5945/p",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u7137",
+   "artist": "Billy Idol",
+   "title": "Don't Stop",
+   "genre": "New wave e pop rock",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 229.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-billy-idol-dont-stop-importado-7137/p",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u7019",
+   "artist": "Elton John & Ray Cooper",
+   "title": "Live from the Rainbow Theatre",
+   "genre": "Rock clássico",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 229.9,
+   "ed": "Importado, ao vivo",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-elton-john-featuring-ray-cooper-live-from-the-rainbow-theatre-with-ray-cooper-importado-7019/p",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u7265",
+   "artist": "Cat Stevens",
+   "title": "Mona Bone Jakon",
+   "genre": "Rock clássico",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 239.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-cat-stevens-mona-bone-jakon-importado-7265/p",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u5837",
+   "artist": "Pixies",
+   "title": "The Night the Zombies Came",
+   "genre": "Alternativo e indie",
+   "store": "Universal Music Store",
+   "price": 269.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-pixies-the-night-the-zombies-came-lp-importado-5837/p",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     269.9
+    ]
+   ]
+  },
+  {
+   "id": "u8566",
+   "artist": "Pat Benatar",
+   "title": "In the Heat of the Night",
+   "genre": "New wave e pop rock",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 249.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-pat-benatar-in-the-heat-of-the-night-importado-8566/p",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u8569",
+   "artist": "Pat Benatar",
+   "title": "Precious Time",
+   "genre": "New wave e pop rock",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 249.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-pat-benatar-precious-time-importado-8569/p",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u8561",
+   "artist": "Mike Oldfield",
+   "title": "Hergest Ridge (The 1974 Demo)",
+   "genre": "Rock clássico",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 259.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-mike-oldfield-hergest-ridge-the-1974-demo-importado-8561/p",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u8459",
+   "artist": "Ben Harper & Charlie Musselwhite",
+   "title": "Get Up!",
+   "genre": "Rock clássico",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 249.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-ben-harper-charlie-musselwhite-get-up-importado-8459/p",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u8525",
+   "artist": "Huey Lewis & the News",
+   "title": "Sports",
+   "genre": "New wave e pop rock",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 249.9,
+   "ed": "Importado, 40 anos",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-huey-lewis-the-news-sports-40th-anniversary-importado-8525/p",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u5782",
+   "artist": "Elton John",
+   "title": "Reg Strikes Back",
+   "genre": "New wave e pop rock",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 249.9,
+   "ed": "Importado, remaster 2023",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-elton-john-reg-strikes-back-lp-remastered-2023-importado-5782/p",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u4361",
+   "artist": "Def Leppard",
+   "title": "Songs from the Sparkle Lounge",
+   "genre": "Metal",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 249.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-def-leppard-songs-from-the-sparkle-lounge-importado-4361/p",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u6977",
+   "artist": "Iggy Pop",
+   "title": "Free",
+   "genre": "Alternativo e indie",
+   "store": "Universal Music Store",
+   "price": 229.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-iggy-pop-free-importado-6977/p",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     229.9
+    ]
+   ]
+  },
+  {
+   "id": "u8599",
+   "artist": "Sting",
+   "title": "The Soul Cages",
+   "genre": "New wave e pop rock",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 269.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-sting-the-soul-cages-importado-8599/p",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u8506",
+   "artist": "Elvis Costello & the Attractions",
+   "title": "Punch the Clock",
+   "genre": "New wave e pop rock",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 249.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-elvis-costello-the-attractions-punch-the-clock-importado-8506/p",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "u8500",
+   "artist": "Elvis Costello",
+   "title": "King of America",
+   "genre": "New wave e pop rock",
+   "store": "Universal Music Store",
+   "price": 189.9,
+   "old": 249.9,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.umusicstore.com/vinil-elvis-costello-the-costello-show-king-of-america-importado-8500/p",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     189.9
+    ]
+   ]
+  },
+  {
+   "id": "m1lusb",
+   "artist": "Lamb of God",
+   "title": "Lamb of God",
+   "genre": "Metal",
+   "store": "Mooca Discos",
+   "price": 300.0,
+   "pix": 285.0,
+   "ed": "Novo e lacrado",
+   "color": "preto",
+   "url": "https://moocadiscos.com.br/produtos/lp-lamb-of-god-lamb-of-god-1lusb/",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     300.0
+    ]
+   ]
+  },
+  {
+   "id": "me3ilb",
+   "artist": "The Black Keys",
+   "title": "Magic Potion",
+   "genre": "Alternativo e indie",
+   "store": "Mooca Discos",
+   "price": 335.0,
+   "pix": 318.25,
+   "ed": "Novo e lacrado",
+   "color": "preto",
+   "url": "https://moocadiscos.com.br/produtos/lp-the-black-keys-magic-potion-e3ilb/",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     335.0
+    ]
+   ]
+  },
+  {
+   "id": "mizmm6",
+   "artist": "David Bowie",
+   "title": "Hunky Dory",
+   "genre": "Rock clássico",
+   "store": "Mooca Discos",
+   "price": 330.0,
+   "pix": 313.5,
+   "ed": "Novo e lacrado",
+   "color": "preto",
+   "url": "https://moocadiscos.com.br/produtos/david-bowie-hunky-dory-izmm6/",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     330.0
+    ]
+   ]
+  },
+  {
+   "id": "mxzs7k",
+   "artist": "Red Hot Chili Peppers",
+   "title": "Mother's Milk",
+   "genre": "Alternativo e indie",
+   "store": "Mooca Discos",
+   "price": 350.0,
+   "pix": 332.5,
+   "ed": "Novo e lacrado",
+   "color": "preto",
+   "url": "https://moocadiscos.com.br/produtos/red-hot-chili-peppers-mothers-milk-xzs7k/",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     350.0
+    ]
+   ]
+  },
+  {
+   "id": "m1fj4y",
+   "artist": "Gentle Giant",
+   "title": "Three Friends",
+   "genre": "Rock clássico",
+   "store": "Mooca Discos",
+   "price": 365.0,
+   "pix": 346.75,
+   "ed": "Importado francês, gatefold",
+   "color": "preto",
+   "url": "https://moocadiscos.com.br/produtos/gentle-giant-three-friends-importado-frances-gatefold-1fj4y/",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     365.0
+    ]
+   ]
+  },
+  {
+   "id": "w-muse-the-wow-signal-opaque-red-shift-vinyl",
+   "artist": "Muse",
+   "title": "The Wow! Signal",
+   "genre": "Alternativo e indie",
+   "store": "Mundo Vinyl",
+   "price": 275.0,
+   "old": 342.0,
+   "pix": 253.0,
+   "ed": "Vinil vermelho opaco, ponta da capa amassada",
+   "color": "vermelho",
+   "url": "https://mundovinyl.com.br/produto/muse-the-wow-signal-opaque-red-shift-vinyl/",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     275.0
+    ]
+   ]
+  },
+  {
+   "id": "w-muse-the-wow-signal-translucent-red-grey-galaxy-vinyl",
+   "artist": "Muse",
+   "title": "The Wow! Signal",
+   "genre": "Alternativo e indie",
+   "store": "Mundo Vinyl",
+   "price": 275.0,
+   "old": 342.0,
+   "pix": 253.0,
+   "ed": "Vinil vermelho e cinza, ponta da capa amassada",
+   "color": "marmore",
+   "url": "https://mundovinyl.com.br/produto/muse-the-wow-signal-translucent-red-grey-galaxy-vinyl/",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     275.0
+    ]
+   ]
+  },
+  {
+   "id": "w-high-voltage-punk-a-tribute-to-ac-dc-black-red-splatter-vinyl",
+   "artist": "Vários artistas",
+   "title": "High Voltage Punk: A Tribute to AC/DC",
+   "genre": "Punk e hardcore",
+   "store": "Mundo Vinyl",
+   "price": 239.0,
+   "pix": 219.88,
+   "ed": "Vinil splatter preto e vermelho",
+   "color": "marmore",
+   "url": "https://mundovinyl.com.br/produto/high-voltage-punk-a-tribute-to-ac-dc-black-red-splatter-vinyl/",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     239.0
+    ]
+   ]
+  },
+  {
+   "id": "w-ac-dc-high-voltage",
+   "artist": "AC/DC",
+   "title": "High Voltage",
+   "genre": "Rock clássico",
+   "store": "Mundo Vinyl",
+   "price": 315.0,
+   "pix": 289.8,
+   "ed": "Novo",
+   "color": "preto",
+   "url": "https://mundovinyl.com.br/produto/ac-dc-high-voltage/",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     315.0
+    ]
+   ]
+  },
+  {
+   "id": "w-joe-bonamassa-the-spirit-of-rory-live-from-cork-red-marble-vinyl",
+   "artist": "Joe Bonamassa",
+   "title": "The Spirit of Rory: Live from Cork",
+   "genre": "Rock clássico",
+   "store": "Mundo Vinyl",
+   "price": 283.0,
+   "pix": 260.36,
+   "ed": "Vinil vermelho marmorizado",
+   "color": "marmore",
+   "url": "https://mundovinyl.com.br/produto/joe-bonamassa-the-spirit-of-rory-live-from-cork-red-marble-vinyl/",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     283.0
+    ]
+   ]
+  },
+  {
+   "id": "w-fleetwood-mac-then-play-on",
+   "artist": "Fleetwood Mac",
+   "title": "Then Play On",
+   "genre": "Rock clássico",
+   "store": "Mundo Vinyl",
+   "price": 367.0,
+   "pix": 337.64,
+   "ed": "Novo",
+   "color": "preto",
+   "url": "https://mundovinyl.com.br/produto/fleetwood-mac-then-play-on/",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     367.0
+    ]
+   ]
+  },
+  {
+   "id": "l989de8",
+   "artist": "Pulp",
+   "title": "This Is Hardcore",
+   "genre": "Alternativo e indie",
+   "store": "Locomotiva Discos",
+   "price": 395.0,
+   "ed": "Duplo",
+   "color": "preto",
+   "url": "https://www.locomotivadiscos.com.br/pd-989de8-lp-pulp-this-is-hardcore-2xlps-novo-lacrado.html",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     395.0
+    ]
+   ]
+  },
+  {
+   "id": "l989d59",
+   "artist": "Alice in Chains",
+   "title": "Unplugged",
+   "genre": "Alternativo e indie",
+   "store": "Locomotiva Discos",
+   "price": 340.0,
+   "ed": "Duplo",
+   "color": "preto",
+   "url": "https://www.locomotivadiscos.com.br/pd-989d59-lp-alice-in-chains-unplugged-2xlps-novo-lacrado.html",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     340.0
+    ]
+   ]
+  },
+  {
+   "id": "l989a55",
+   "artist": "The Shins",
+   "title": "Oh, Inverted World",
+   "genre": "Alternativo e indie",
+   "store": "Locomotiva Discos",
+   "price": 230.0,
+   "ed": "Novo e lacrado",
+   "color": "preto",
+   "url": "https://www.locomotivadiscos.com.br/pd-989a55-lp-the-shins-oh-inverted-world-novo-lacrado.html",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     230.0
+    ]
+   ]
+  },
+  {
+   "id": "l989a4e",
+   "artist": "Yeah Yeah Yeahs",
+   "title": "Show Your Bones",
+   "genre": "Alternativo e indie",
+   "store": "Locomotiva Discos",
+   "price": 250.0,
+   "ed": "Novo e lacrado",
+   "color": "preto",
+   "url": "https://www.locomotivadiscos.com.br/pd-989a4e-lp-yeah-yeah-yeahs-show-your-bones-novo-lacrado.html",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     250.0
+    ]
+   ]
+  },
+  {
+   "id": "l989681",
+   "artist": "The Flaming Lips",
+   "title": "Transmissions from the Satellite Heart",
+   "genre": "Alternativo e indie",
+   "store": "Locomotiva Discos",
+   "price": 260.0,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.locomotivadiscos.com.br/pd-989681-lp-flaming-lips-transmissions-from-the-satellite-imp-novo-lacrado.html",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     260.0
+    ]
+   ]
+  },
+  {
+   "id": "l989680",
+   "artist": "The Lemonheads",
+   "title": "Hate Your Friends",
+   "genre": "Punk e hardcore",
+   "store": "Locomotiva Discos",
+   "price": 230.0,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.locomotivadiscos.com.br/pd-989680-lp-lemonheads-hate-your-friends-imp-novo-lacrado.html",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     230.0
+    ]
+   ]
+  },
+  {
+   "id": "l989a54",
+   "artist": "The Members",
+   "title": "Version",
+   "genre": "Punk e hardcore",
+   "store": "Locomotiva Discos",
+   "price": 230.0,
+   "ed": "Novo e lacrado",
+   "color": "preto",
+   "url": "https://www.locomotivadiscos.com.br/pd-989a54-lp-the-members-version-novo-lacrado.html",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     230.0
+    ]
+   ]
+  },
+  {
+   "id": "l9859d7",
+   "artist": "Rollins Band",
+   "title": "Life Time",
+   "genre": "Punk e hardcore",
+   "store": "Locomotiva Discos",
+   "price": 240.0,
+   "ed": "Importado",
+   "color": "preto",
+   "url": "https://www.locomotivadiscos.com.br/pd-9859d7-lp-rollins-band-life-time-imp-novo-lacrado.html",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     240.0
+    ]
+   ]
+  },
+  {
+   "id": "l984490",
+   "artist": "D.R.I.",
+   "title": "Thrash Zone",
+   "genre": "Punk e hardcore",
+   "store": "Locomotiva Discos",
+   "price": 240.0,
+   "ed": "Novo e lacrado",
+   "color": "preto",
+   "url": "https://www.locomotivadiscos.com.br/pd-984490-lp-dri-thrash-zone-novo-lacrado.html",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     240.0
+    ]
+   ]
+  },
+  {
+   "id": "l989e61",
+   "artist": "Dead Fish",
+   "title": "Um Homem Só",
+   "genre": "Punk e hardcore",
+   "store": "Locomotiva Discos",
+   "price": 290.0,
+   "ed": "Novo e lacrado",
+   "color": "preto",
+   "url": "https://www.locomotivadiscos.com.br/pd-989e61-lp-dead-fish-um-homem-so-novo-lacrado.html",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     290.0
+    ]
+   ],
+   "br": true
+  },
+  {
+   "id": "l989e5e",
+   "artist": "Dead Fish",
+   "title": "Ponto Cego",
+   "genre": "Punk e hardcore",
+   "store": "Locomotiva Discos",
+   "price": 290.0,
+   "ed": "Novo e lacrado",
+   "color": "preto",
+   "url": "https://www.locomotivadiscos.com.br/pd-989e5e-lp-dead-fish-ponto-cego-novo-lacrado.html",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     290.0
+    ]
+   ],
+   "br": true
+  },
+  {
+   "id": "l98813f",
+   "artist": "Homeless",
+   "title": "Obscuro Lado da Alma",
+   "genre": "Punk e hardcore",
+   "store": "Locomotiva Discos",
+   "price": 170.0,
+   "ed": "Novo e lacrado",
+   "color": "preto",
+   "url": "https://www.locomotivadiscos.com.br/pd-98813f-lp-homeless-obscuro-lado-da-alma-novo-lacrado.html",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     170.0
+    ]
+   ]
+  },
+  {
+   "id": "l98216b",
+   "artist": "Soulfly",
+   "title": "Savages",
+   "genre": "Metal",
+   "store": "Locomotiva Discos",
+   "price": 295.0,
+   "ed": "Duplo, vinil dourado",
+   "color": "dourado",
+   "url": "https://www.locomotivadiscos.com.br/pd-98216b-lp-soulfly-savages-vinil-duplo-gold-vinyl-novo-lacrado.html",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     295.0
+    ]
+   ]
+  },
+  {
+   "id": "l988e01",
+   "artist": "Angra",
+   "title": "Holy Land",
+   "genre": "Metal",
+   "store": "Locomotiva Discos",
+   "price": 450.0,
+   "ed": "Duplo, vinil azul",
+   "color": "azul",
+   "url": "https://www.locomotivadiscos.com.br/pd-988e01-lp-angra-holy-land-2xlps-vinil-azul-novo-lacrado.html",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     450.0
+    ]
+   ],
+   "br": true
+  },
+  {
+   "id": "l983652",
+   "artist": "Angra",
+   "title": "Rebirth",
+   "genre": "Metal",
+   "store": "Locomotiva Discos",
+   "price": 450.0,
+   "ed": "Duplo, vinil preto",
+   "color": "preto",
+   "url": "https://www.locomotivadiscos.com.br/pd-983652-lp-angra-rebirth-2xlps-vinil-preto-novo-lacrado.html",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     450.0
+    ]
+   ],
+   "br": true
+  },
+  {
+   "id": "l989dfa",
+   "artist": "Terreno Baldio",
+   "title": "Além das Lendas Brasileiras",
+   "genre": "Rock clássico",
+   "store": "Locomotiva Discos",
+   "price": 230.0,
+   "ed": "Novo e lacrado",
+   "color": "preto",
+   "url": "https://www.locomotivadiscos.com.br/pd-989dfa-lp-terreno-baldio-alem-das-lendas-brasileiras-novo-lacrado.html",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     230.0
+    ]
+   ],
+   "br": true
+  },
+  {
+   "id": "l989df7",
+   "artist": "Mopho",
+   "title": "Sine Diabolo Nullus Deus",
+   "genre": "Alternativo e indie",
+   "store": "Locomotiva Discos",
+   "price": 230.0,
+   "ed": "Novo e lacrado",
+   "color": "preto",
+   "url": "https://www.locomotivadiscos.com.br/pd-989df7-lp-mopho-sine-diabolo-nullus-deus-novo-lacrado.html",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     230.0
+    ]
+   ],
+   "br": true
+  },
+  {
+   "id": "t-lp-aguirre-siete-vidas",
+   "artist": "Aguirre",
+   "title": "Siete Vidas",
+   "genre": "Rock clássico",
+   "store": "Maleta Discos",
+   "price": 150.0,
+   "old": 200.0,
+   "ed": "Importado da Argentina, selo Zorn, 2022",
+   "color": "preto",
+   "url": "https://maletadiscos.com/produtos/lp-aguirre-siete-vidas/",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     150.0
+    ]
+   ],
+   "stock": 1
+  },
+  {
+   "id": "t-lp-sociedade-da-gra-ordem-kavernista-apresenta-sessao-das-10",
+   "artist": "Sociedade da Grã-Ordem Kavernista",
+   "title": "Sessão das 10",
+   "genre": "Rock clássico",
+   "store": "Maleta Discos",
+   "price": 220.0,
+   "ed": "Novo",
+   "color": "preto",
+   "url": "https://maletadiscos.com/produtos/lp-sociedade-da-gra-ordem-kavernista-apresenta-sessao-das-10/",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     220.0
+    ]
+   ],
+   "br": true
+  },
+  {
+   "id": "t-lp-cachorro-grande-electromod",
+   "artist": "Cachorro Grande",
+   "title": "Electromod",
+   "genre": "Alternativo e indie",
+   "store": "Maleta Discos",
+   "price": 180.0,
+   "ed": "Novo",
+   "color": "preto",
+   "url": "https://maletadiscos.com/produtos/lp-cachorro-grande-electromod/",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     180.0
+    ]
+   ],
+   "br": true
+  },
+  {
+   "id": "t-lp-cachorro-grande-costa-do-marfim-duplo",
+   "artist": "Cachorro Grande",
+   "title": "Costa do Marfim",
+   "genre": "Alternativo e indie",
+   "store": "Maleta Discos",
+   "price": 260.0,
+   "ed": "Duplo",
+   "color": "preto",
+   "url": "https://maletadiscos.com/produtos/lp-cachorro-grande-costa-do-marfim-duplo/",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     260.0
+    ]
+   ],
+   "br": true
+  },
+  {
+   "id": "t-lp-patrulha-do-espaco-segundo-album-1981",
+   "artist": "Patrulha do Espaço",
+   "title": "Segundo Álbum",
+   "genre": "Rock clássico",
+   "store": "Maleta Discos",
+   "price": 200.0,
+   "ed": "Álbum de 1981",
+   "color": "preto",
+   "url": "https://maletadiscos.com/produtos/lp-patrulha-do-espaco-segundo-album-1981/",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     200.0
+    ]
+   ],
+   "br": true
+  },
+  {
+   "id": "t-lp-agridoce-agridoce-laranja",
+   "artist": "Agridoce",
+   "title": "Agridoce",
+   "genre": "Alternativo e indie",
+   "store": "Maleta Discos",
+   "price": 200.0,
+   "ed": "Vinil laranja",
+   "color": "laranja",
+   "url": "https://maletadiscos.com/produtos/lp-agridoce-agridoce-laranja/",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     200.0
+    ]
+   ],
+   "br": true
+  },
+  {
+   "id": "t-lp-graforreia-xilarmonica-chapinhas-de-ouro-u8kll",
+   "artist": "Graforréia Xilarmônica",
+   "title": "Chapinhas de Ouro",
+   "genre": "Alternativo e indie",
+   "store": "Maleta Discos",
+   "price": 200.0,
+   "ed": "Novo",
+   "color": "preto",
+   "url": "https://maletadiscos.com/produtos/lp-graforreia-xilarmonica-chapinhas-de-ouro-u8kll/",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     200.0
+    ]
+   ],
+   "br": true
+  },
+  {
+   "id": "t-lp-novos-baianos-acabou-chorare",
+   "artist": "Novos Baianos",
+   "title": "Acabou Chorare",
+   "genre": "Rock clássico",
+   "store": "Maleta Discos",
+   "price": 250.0,
+   "ed": "Novo",
+   "color": "preto",
+   "url": "https://maletadiscos.com/produtos/lp-novos-baianos-acabou-chorare/",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     250.0
+    ]
+   ],
+   "br": true
+  },
+  {
+   "id": "t-lp-soda-stereo-dynamo",
+   "artist": "Soda Stereo",
+   "title": "Dynamo",
+   "genre": "New wave e pop rock",
+   "store": "Maleta Discos",
+   "price": 270.0,
+   "ed": "Rock argentino",
+   "color": "preto",
+   "url": "https://maletadiscos.com/produtos/lp-soda-stereo-dynamo/",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     270.0
+    ]
+   ]
+  },
+  {
+   "id": "t-lp-pappos-blues-vol-2",
+   "artist": "Pappo's Blues",
+   "title": "Vol. 2",
+   "genre": "Rock clássico",
+   "store": "Maleta Discos",
+   "price": 270.0,
+   "ed": "Rock argentino",
+   "color": "preto",
+   "url": "https://maletadiscos.com/produtos/lp-pappos-blues-vol-2/",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     270.0
+    ]
+   ]
+  },
+  {
+   "id": "t-lp-invisible-durazno-sangrando",
+   "artist": "Invisible",
+   "title": "Durazno Sangrando",
+   "genre": "Rock clássico",
+   "store": "Maleta Discos",
+   "price": 270.0,
+   "ed": "Rock argentino",
+   "color": "preto",
+   "url": "https://maletadiscos.com/produtos/lp-invisible-durazno-sangrando/",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     270.0
+    ]
+   ]
+  },
+  {
+   "id": "t-lp-seru-giran-bicicleta",
+   "artist": "Serú Girán",
+   "title": "Bicicleta",
+   "genre": "Rock clássico",
+   "store": "Maleta Discos",
+   "price": 320.0,
+   "ed": "Rock argentino",
+   "color": "preto",
+   "url": "https://maletadiscos.com/produtos/lp-seru-giran-bicicleta/",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     320.0
+    ]
+   ]
+  },
+  {
+   "id": "t-lp-babasonicos-jessico",
+   "artist": "Babasónicos",
+   "title": "Jessico",
+   "genre": "Alternativo e indie",
+   "store": "Maleta Discos",
+   "price": 290.0,
+   "ed": "Rock argentino",
+   "color": "preto",
+   "url": "https://maletadiscos.com/produtos/lp-babasonicos-jessico/",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     290.0
+    ]
+   ]
+  },
+  {
+   "id": "t-lp-muse-black-holes-and-revelations",
+   "artist": "Muse",
+   "title": "Black Holes and Revelations",
+   "genre": "Alternativo e indie",
+   "store": "Maleta Discos",
+   "price": 280.0,
+   "ed": "Novo",
+   "color": "preto",
+   "url": "https://maletadiscos.com/produtos/lp-muse-black-holes-and-revelations/",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     280.0
+    ]
+   ]
+  },
+  {
+   "id": "t-lp-joy-division-unknown-pleasures",
+   "artist": "Joy Division",
+   "title": "Unknown Pleasures",
+   "genre": "New wave e pop rock",
+   "store": "Maleta Discos",
+   "price": 320.0,
+   "ed": "Novo",
+   "color": "preto",
+   "url": "https://maletadiscos.com/produtos/lp-joy-division-unknown-pleasures/",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     320.0
+    ]
+   ]
+  },
+  {
+   "id": "t-lp-papa-roach-the-best-of-papa-roach-to-be-loved-duplo-colorido",
+   "artist": "Papa Roach",
+   "title": "To Be Loved: The Best Of",
+   "genre": "Metal",
+   "store": "Maleta Discos",
+   "price": 300.0,
+   "ed": "Duplo, vinil colorido",
+   "color": "marmore",
+   "url": "https://maletadiscos.com/produtos/lp-papa-roach-the-best-of-papa-roach-to-be-loved-duplo-colorido/",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     300.0
+    ]
+   ]
+  },
+  {
+   "id": "v-ratos-de-porao-homem-inimigo-do-homem-lacrado-o",
+   "artist": "Ratos de Porão",
+   "title": "Homem Inimigo do Homem",
+   "genre": "Punk e hardcore",
+   "store": "Vinil Records",
+   "price": 262.9,
+   "old": 383.9,
+   "stock": 2,
+   "ed": "Lacrado",
+   "color": "preto",
+   "url": "https://vinilrecords.com.br/produto/ratos-de-porao-homem-inimigo-do-homem-lacrado-o/",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     262.9
+    ]
+   ],
+   "br": true
+  },
+  {
+   "id": "v-accept-russian-roulette",
+   "artist": "Accept",
+   "title": "Russian Roulette",
+   "genre": "Metal",
+   "store": "Vinil Records",
+   "price": 351.99,
+   "ed": "Importado, lacrado",
+   "color": "preto",
+   "url": "https://vinilrecords.com.br/produto/accept-russian-roulette/",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     351.99
+    ]
+   ]
+  },
+  {
+   "id": "v-the-vandals-when-in-rome-do-as-the-vandals",
+   "artist": "The Vandals",
+   "title": "When in Rome Do as the Vandals",
+   "genre": "Punk e hardcore",
+   "store": "Vinil Records",
+   "price": 285.99,
+   "ed": "Importado, lacrado",
+   "color": "preto",
+   "url": "https://vinilrecords.com.br/produto/the-vandals-when-in-rome-do-as-the-vandals/",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     285.99
+    ]
+   ]
+  },
+  {
+   "id": "d-slipknot-slipknot-lp-album-ltd-re-rp-yel-m-m-4050",
+   "artist": "Slipknot",
+   "title": "Slipknot",
+   "genre": "Metal",
+   "store": "Doze Cascavel",
+   "price": 400.0,
+   "ed": "Estado novo, vinil amarelo",
+   "color": "amarelo",
+   "url": "https://www.lojadadoze.com.br/slipknot-slipknot-lp-album-ltd-re-rp-yel-m-m-4050",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     400.0
+    ]
+   ]
+  },
+  {
+   "id": "d-the-strokes-comedown-machine-lp-album-re-180-m-m-4052",
+   "artist": "The Strokes",
+   "title": "Comedown Machine",
+   "genre": "Alternativo e indie",
+   "store": "Doze Cascavel",
+   "price": 360.0,
+   "ed": "Estado novo, 180 g",
+   "color": "preto",
+   "url": "https://www.lojadadoze.com.br/the-strokes-comedown-machine-lp-album-re-180-m-m-4052",
+   "first": "2026-12-24",
+   "hist": [
+    [
+     "2026-12-24",
+     360.0
+    ]
+   ]
   }
  ]
 }
